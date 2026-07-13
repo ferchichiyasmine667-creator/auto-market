@@ -10,5 +10,7 @@ export const routes: Routes = [
     { path: 'cars', component: Cars },
     { path: 'moto', component: Moto },
     { path: 'pieces', component: Pieces },
-    { path: 'accessoires', component: Accessoires }
+    { path: 'accessoires', component: Accessoires },
+    { path: 'pneus', component: Pneus},
+    
 ];
