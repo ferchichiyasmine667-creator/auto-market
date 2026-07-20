@@ -1,0 +1,125 @@
+/* Style de la zone de bienvenue */
+.welcome-container {
+    padding: 40px 30px;
+    background-color: #f8f9fa;
+    min-height: calc(100vh - 70px);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+  }
+  
+  /* Bannière principale (Hero) */
+  .hero-card {
+    background: linear-gradient(135deg, #1f242d 0%, #2d323e 100%);
+    border-radius: 16px;
+    padding: 50px 40px;
+    color: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+  }
+  
+  .hero-content {
+    max-width: 650px;
+  }
+  
+  .badge {
+    background-color: rgba(255, 193, 7, 0.15);
+    color: #ffc107;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    margin-bottom: 15px;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+  }
+  
+  .hero-content p {
+    font-size: 1.05rem;
+    color: #b0b7c3;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+  
+  /* Boutons d'action */
+  .action-buttons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-primary {
+    background-color: #ffc107; /* Couleur jaune d'AutoMarket */
+    color: #1a1d24;
+  }
+  
+  .btn-primary:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px);
+  }
+  
+  .btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: #ffffff;
+  }
+  
+  /* Grille des fonctionnalités */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  
+  .feature-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  }
+  
+  .feature-card .icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  
+  .feature-card h3 {
+    font-size: 1.1rem;
+    margin: 0 0 10px 0;
+    color: #1a1d24;
+  }
+  
+  .feature-card p {
+    font-size: 0.9rem;
+    color: #6c757d;
+    line-height: 1.5;
+    margin: 0;
+  }
